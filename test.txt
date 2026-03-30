@@ -1,1 +1,1 @@
-Hello, this is my first Git practice
+I am learning Git step by step
